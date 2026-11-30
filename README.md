@@ -20,6 +20,7 @@ authoritative list if this table ever drifts:
 | [`package.json`](package.json) | `protobufjs` | 7.6.6 |
 | [`package.json`](package.json) | `fast-uri` | 3.1.7 |
 | [`package.json`](package.json) | `minimatch → brace-expansion` | 5.0.9 |
+| [`website/package.json`](website/package.json) | `@modelcontextprotocol/sdk` | 1.32.1 |
 | [`website/package.json`](website/package.json) | `@modelcontextprotocol/sdk → @hono/node-server` | 2.0.12 |
 | [`website/package.json`](website/package.json) | `@modelcontextprotocol/sdk → hono` | 4.13.7 |
 | [`website/package.json`](website/package.json) | `router → path-to-regexp` | 8.4.2 |
